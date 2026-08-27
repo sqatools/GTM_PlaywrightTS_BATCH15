@@ -1,0 +1,43 @@
+function starPattern(){
+for(var i=1; i<=6;i++){
+    var temp=""
+for(var j=1;j<=i;j++){
+    temp = temp + " " + "*"
+}
+console.log(temp)
+}
+}
+starPattern()
+
+function ReverseStarPattern(){
+for(var i=6; i>=1;i--){
+    var temp=""
+for(var j=1;j<=i;j++){
+    temp = temp + " " + "*"
+}
+console.log(temp)
+}
+}
+ReverseStarPattern()
+
+
+/*OUTPUT IS BELOW
+- - - - * - - - - i=1
+- - - - * - - - - i=1
+*/
+function PyramidPattern(){
+for(var i=1; i<=5;i++){
+    var temp = ""
+for(var j=1;j<=9;j++){
+    if(i==1){
+if(j==5){
+    temp = temp + " "
+}
+    }
+    temp = temp + " " + "*"
+}
+}
+
+console.log(temp)
+}
+PyramidPattern()
