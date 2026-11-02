@@ -73,7 +73,7 @@ console.log("#########################################")
 // splice(index; delete count; value to add)
 var str5 = ["we", "are", "learning", "Typescript"]
 
-str5.splice(1, 0, "JavaScript")
+str5.splice(1, 1, "JavaScript")
 console.log("Array 5 :", str5)
 // [ 'we', 'JavaScript', 'are', 'learning', 'Typescript' ]
 
@@ -168,12 +168,8 @@ console.log("result :", result)
 
 
 var arr = [20, 30, 10, 5, 15, 18, 40, 25, 22];
-
 var sum = 0;
-
-for (var value of arr) 
-    {
+for (var value of arr) {
     sum = sum + value;
 }
-
 console.log("Sum of array:", sum);

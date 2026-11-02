@@ -32,3 +32,9 @@ syntax: array.sort((a, b) => b - a); // Descending order
 
 
 
+
+for...in → Returns the index (position) of an array.
+for...of → Returns the value (element) of an array.
+
+
+
