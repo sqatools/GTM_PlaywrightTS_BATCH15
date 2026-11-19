@@ -21,7 +21,7 @@ test.describe("Playwright Locators Methods", () => {
 
         await page.waitForTimeout(2000)
 
-        const Tbutton = page.getByRole("button", { name: "Toggle Button" })
+        const Tbutton = page.await page.getByText('getByPlaceholder() Locators Locate input elements by their placeholder text.').click();("button", { name: "Toggle Button" })
         // assertion and verify button status.
         await expect(Tbutton).toBeVisible()
 
